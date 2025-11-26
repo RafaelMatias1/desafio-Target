@@ -1,0 +1,23 @@
+# Arquivos compilados Java
+*.class
+*.jar
+
+# Arquivos de IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Arquivos de log
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+*~
+
+# Build
+build/
+dist/
+target/
